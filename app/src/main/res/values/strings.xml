@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Ndejje University ID</string>
+
+    <string name="student_name">WANGADYA RUSTEN</string>
+    <string name="label_programme">Programme: </string>
+    <string name="value_programme">BSc in Computer Science</string>
+    <string name="label_reg_no">Registration Number: </string>
+    <string name="label_issue_date">Date of Issue: </string>
+    <string name="value_issue_date">01/02/2026</string>
+    <string name="label_expiry_date">Expiry Date: </string>
+    <string name="value_expiry_date">01/02/2029</string>
+</resources>
