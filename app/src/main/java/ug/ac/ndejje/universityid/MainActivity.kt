@@ -52,7 +52,7 @@ fun NduStudentIDCard() {
         shape = RoundedCornerShape(16.dp),
         elevation = CardDefaults.elevatedCardElevation(8.dp),
         modifier = Modifier
-            .width(420.dp)
+            .width(421.dp)
             .height(260.dp)
     ) {
         Box(modifier = Modifier.fillMaxSize().background(Color.White)) {
